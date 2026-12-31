@@ -1,18 +1,18 @@
 {
-  "version": 19,
+  "version": 20,
   "enc": "aes-gcm",
-  "iv": "zwgXLa+7umC86cNa",
+  "iv": "pyRh5mHcsx9GYe7i",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v19.enc1",
-  "sha256": "a61b347ac43f24fb387399852a75cd81065d3ab26278bdf5297725de521f338c",
-  "notes": "V19：05战斗/02选角/04地图三屏还原（Codex PR5/6/7）"
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v20.enc1",
+  "sha256": "d8820aae9b66ad17bdd4ff24f3eaddc06cb6b676a7314e2b490a1dac0836d63d",
+  "notes": "V20：四路检查修复（存档备份校验/全部位附魔/DoT吸血/符文Boss/寒霜/铜锣/道具无敌霸体/野蛮卡死/回城镇与杂货翻页断链）"
 }
