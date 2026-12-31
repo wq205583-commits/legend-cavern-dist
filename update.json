@@ -1,18 +1,18 @@
 {
-  "version": 21,
+  "version": 22,
   "enc": "aes-gcm",
-  "iv": "lmotpNw0pBzafdop",
+  "iv": "4toBkQb/ieqytiyH",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v21.enc1",
-  "sha256": "103a3939e7e12960db8f2c0d38aceb33b62bc05b839f66b35e0c68ff2a24a5c8",
-  "notes": "V21：剩余九屏美工第1批（06决斗场干净擂台+战绩面板、07背包残边清除+详情填实、08打造双排星/伪字/黑条清除+新图标）"
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v22.enc1",
+  "sha256": "0c0074635e8fb9b6c990ecb8b268943fced9ead8a26aff113d2b845697070ddb",
+  "notes": "V22：剩余九屏美工第2批（09酒馆新卡图+下注说明、10杂货21道具图标全对+去emoji+第4页填实、11药店大力丸/幸运符新图标+第6格说明卡）"
 }
