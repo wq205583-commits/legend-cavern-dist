@@ -1,18 +1,18 @@
 {
-  "version": 25,
+  "version": 26,
   "enc": "aes-gcm",
-  "iv": "DCjpkVYJEyGLeey6",
+  "iv": "3v2SfG75AQ+g54Bh",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v25.enc1",
-  "sha256": "b4dad932ac51700c5bc607c5360ee510fc4ff37c5cd906b47dbb7b1f2667e69e",
-  "notes": "V25：MengTo审计P0修复（掉落回收/打造pending持久化/技能分级顿帧/Boss冲锋可躲/小怪出手上限/board降档/音频声部上限）"
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc1",
+  "sha256": "c233e910bdabb52e6845be8fe43986a5de070443339dba959ec74a01a84d7219",
+  "notes": "V26：人物背包与武器打造拆分，暗黑式人物面板（属性/筛选/对比/品质光）"
 }
