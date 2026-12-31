@@ -1,18 +1,20 @@
 {
-  "version": 29,
+  "version": 30,
   "enc": "aes-gcm",
-  "iv": "Hgx8F6eoGdqd5nv+",
+  "iv": "hSbTrovrxY43ORLP",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v29.enc1",
-  "sha256": "f7fa49fc0c5938c529430ce9f79e02583483562c79027a0f29b25776db8b7542",
-  "notes": "V29：Gemini三路审查修复（高6/中13/低项与数值P0P1，强化不降级祝福、技能单乘、Boss保底后移、PK安慰奖防刷、背包60自动分解）"
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc1",
+  "sha256": "3365156ddad8b5002cbd808bc2e12c5afdf3319634d2275d4de66117e11aa69e",
+  "notes": "V30：三屏人物修复（登录黑金大将/选角青铜金战士/城镇红衣老板娘）+全覆盖审查修复（安卓壳安全加固与清单签名、发布脚本护栏、测试假绿修复、引擎脚本抽源）",
+  "sig_alg": "ES256",
+  "sig": "MEQCICbFsx/Ll0N7VlC1cQbkL8QhvA9vSlrhNsVfgvF8WttvAiBrdMkcG7VjxUFllZEkSjOsKHEfiASbjxjy7jwgpvnliw=="
 }
