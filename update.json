@@ -1,20 +1,20 @@
 {
-  "version": 30,
+  "version": 31,
   "enc": "aes-gcm",
-  "iv": "hSbTrovrxY43ORLP",
+  "iv": "espqLOf6p9YL946x",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v30.enc1",
-  "sha256": "3365156ddad8b5002cbd808bc2e12c5afdf3319634d2275d4de66117e11aa69e",
-  "notes": "V30：三屏人物修复（登录黑金大将/选角青铜金战士/城镇红衣老板娘）+全覆盖审查修复（安卓壳安全加固与清单签名、发布脚本护栏、测试假绿修复、引擎脚本抽源）",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc1",
+  "sha256": "4d3c36f5beb939d041b5d32d8444f1be43ddc6c75d8672cb13fa915e86dcbdbb",
+  "notes": "V31紧急修复：进不去问题，非致命错误不遮屏、启动信号提前、Game.begin异常不挡进入画面",
   "sig_alg": "ES256",
-  "sig": "MEQCICbFsx/Ll0N7VlC1cQbkL8QhvA9vSlrhNsVfgvF8WttvAiBrdMkcG7VjxUFllZEkSjOsKHEfiASbjxjy7jwgpvnliw=="
+  "sig": "MEYCIQDFoEZ6XTvTEQ2zqRBwFL5TRmeZDTZJpDegtwTI/hLuSgIhAKLVqTP+iJObOS02G2MyOJAixzjpIl2ymB5vDIumFyW5"
 }
