@@ -1,18 +1,18 @@
 {
-  "version": 27,
+  "version": 28,
   "enc": "aes-gcm",
-  "iv": "hPezO8s3Vw6gOtyK",
+  "iv": "F5F/4J5dpn8L9Jp0",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc1",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v28.enc1",
   "sha256": "8cfca73cd4bf9879829387de3920efe6b9136c70e9c1a4dbb345c551b3db30fa",
-  "notes": "V27：09-14六屏美工收官（酒馆/杂货四页/药店/自创武功形态效果可切换/结算战报/设置存档导出导入）+Alderford元素组合（酒液湿地导电冻结、火油爆燃冻灭、烈火砸地查油）+自创封顶10级/PK开场CD/控制递减控免/存档双槽自动恢复/高额下注确认"
+  "notes": "V28：登录黑金守城大将/选角青铜蓝披风战士/城镇红衣老板娘三屏人物差异化+三屏动效UI（呼吸光落叶旗帜微光光环）"
 }
