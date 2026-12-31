@@ -1,7 +1,7 @@
 {
   "version": 24,
   "enc": "aes-gcm",
-  "iv": "tKe1pM8ZilAxKAzh",
+  "iv": "CrBJyJjrH+2/bjIH",
   "parts": [
     "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v24.enc1",
     "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v24.enc2",
@@ -14,5 +14,5 @@
   ],
   "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v24.enc1",
   "sha256": "3a955da2ae4871900f1ce26aef1905783d8fcb0c318022911027f32478bb43eb",
-  "notes": "V23：剩余九屏美工第3批（12自创龙形掌法+真实威力冷却、13结算胜负标题+掉落类型图标+真实增量、14设置古代圆环+木牌玉扣控件）"
+  "notes": "V24：剩余九屏美工第3批12/13/14（含MengTo应用批，修复并行清单覆盖）"
 }
