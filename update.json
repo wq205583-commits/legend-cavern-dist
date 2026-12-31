@@ -1,20 +1,20 @@
 {
-  "version": 34,
+  "version": 35,
   "enc": "aes-gcm",
-  "iv": "FcMsB0Pa+kKSt2VS",
+  "iv": "Mw34BY6kjf3IEsZJ",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc1",
-  "sha256": "b0f91976c20762b4d6f9841939ebe27668abe5b813c2855665989a6db6be5ef1",
-  "notes": "V34：视频技能特效打击感补完（爆点核心缩小防白团盖刀光，六特效截图复验）",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc1",
+  "sha256": "7ebdf7e1627dba7e0e442e1b2f5d6f9c0c2e7c4792993b43aa109155b64baafd",
+  "notes": "V35：视频特效可见度修复+Grok打击感参数（投射物走帧表/图集alpha增亮/trauma屏震/顿帧分级）",
   "sig_alg": "ES256",
-  "sig": "MEYCIQC4ImR9WdWR2kzzLljqZKp+hrJBTJZCKgj8pEeUDGkJnwIhALSJXRHclXxeCnc9/2XPGR8yFkgBBkCjISL21elGHCQw"
+  "sig": "MEUCIQDfluaPM+5pQGiGkKj6Q2nedP5PKUxOrtwgBkGhUZxLfgIgYPFKmGNqJ4p0IQ+w6TC4FVLyNBTFFlQ4gY+DO9t0VeE="
 }
