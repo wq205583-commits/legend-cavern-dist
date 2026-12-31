@@ -1,19 +1,18 @@
 {
-  "version": 13,
+  "version": 18,
   "enc": "aes-gcm",
-  "iv": "ng3cVq8klodrBGu2",
+  "iv": "9uEKgowZLd9k4yND",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc8",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc9"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v13.enc1",
-  "sha256": "0cd16a6f13fb60fdfdfb6c0e60cf703e552c3e9c198251b7e6960b1c4eae4538",
-  "notes": "V13登录选角残边清理+银杏山谷怪物名实对应场景HUD修复"
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v18.enc1",
+  "sha256": "e30eb4c16de4bcf6e5b29c56db0cc2c00ef6af56cacb902150950c151675d7b9",
+  "notes": "V18热更新：V17汇合内容 城镇大厅+登录双剑放大+Gemini深度优化"
 }
