@@ -1,20 +1,20 @@
 {
-  "version": 31,
+  "version": 32,
   "enc": "aes-gcm",
-  "iv": "espqLOf6p9YL946x",
+  "iv": "E0OzpOXgvEyrqgc2",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v31.enc1",
-  "sha256": "4d3c36f5beb939d041b5d32d8444f1be43ddc6c75d8672cb13fa915e86dcbdbb",
-  "notes": "V31紧急修复：进不去问题，非致命错误不遮屏、启动信号提前、Game.begin异常不挡进入画面",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v32.enc1",
+  "sha256": "24abe1e56f2994e7a35c4e835a27e54745ccf45d25236b6cd38a6eaa5468acb2",
+  "notes": "V32：背包装备显示重叠修复，槽位名称部位星级分行、格子名称截断星级独立行",
   "sig_alg": "ES256",
-  "sig": "MEYCIQDFoEZ6XTvTEQ2zqRBwFL5TRmeZDTZJpDegtwTI/hLuSgIhAKLVqTP+iJObOS02G2MyOJAixzjpIl2ymB5vDIumFyW5"
+  "sig": "MEYCIQDu83119sNMOHngom4miP809mGcxB8RY/bAnMgebIWHwAIhAMdoQkXxGWsqV9oCDucZ1sA3ZIYd9Qp0oSM17H+qybtw"
 }
