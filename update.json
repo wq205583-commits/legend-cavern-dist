@@ -1,18 +1,18 @@
 {
-  "version": 26,
+  "version": 27,
   "enc": "aes-gcm",
-  "iv": "3v2SfG75AQ+g54Bh",
+  "iv": "hPezO8s3Vw6gOtyK",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v26.enc1",
-  "sha256": "c233e910bdabb52e6845be8fe43986a5de070443339dba959ec74a01a84d7219",
-  "notes": "V26：人物背包与武器打造拆分，暗黑式人物面板（属性/筛选/对比/品质光）"
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v27.enc1",
+  "sha256": "8cfca73cd4bf9879829387de3920efe6b9136c70e9c1a4dbb345c551b3db30fa",
+  "notes": "V27：09-14六屏美工收官（酒馆/杂货四页/药店/自创武功形态效果可切换/结算战报/设置存档导出导入）+Alderford元素组合（酒液湿地导电冻结、火油爆燃冻灭、烈火砸地查油）+自创封顶10级/PK开场CD/控制递减控免/存档双槽自动恢复/高额下注确认"
 }
