@@ -1,0 +1,19 @@
+{
+  "version": 12,
+  "enc": "aes-gcm",
+  "iv": "HkKvCO5ojx85CiA1",
+  "parts": [
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc8",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc9"
+  ],
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v12.enc1",
+  "sha256": "fdf75c50b81e91ad87815e572aea39829befa30ae924ad8edc6f6dfd98a7a4a6",
+  "notes": "V12菜单独立素材拆分+PK场景模型技能特效美化"
+}
