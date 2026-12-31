@@ -1,20 +1,20 @@
 {
-  "version": 33,
+  "version": 34,
   "enc": "aes-gcm",
-  "iv": "q1vGKKUy8e1we8QM",
+  "iv": "FcMsB0Pa+kKSt2VS",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v33.enc1",
-  "sha256": "82242d46d2df3b69bb9571ed6b205888b0d9d009be241f32f66350209328f700",
-  "notes": "V33：视频生成五技能+普攻特效帧表替换简陋特效，打击感顿帧震屏形变校准",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v34.enc1",
+  "sha256": "b0f91976c20762b4d6f9841939ebe27668abe5b813c2855665989a6db6be5ef1",
+  "notes": "V34：视频技能特效打击感补完（爆点核心缩小防白团盖刀光，六特效截图复验）",
   "sig_alg": "ES256",
-  "sig": "MEQCICuo5P+U9OqeVUDcUmv0uthIPlmk7jO05lmMYyKC4NUXAiAasINESCuHq5+mRFF7Dy91xiFiEd3aknBN6WjGSI2yjw=="
+  "sig": "MEYCIQC4ImR9WdWR2kzzLljqZKp+hrJBTJZCKgj8pEeUDGkJnwIhALSJXRHclXxeCnc9/2XPGR8yFkgBBkCjISL21elGHCQw"
 }
