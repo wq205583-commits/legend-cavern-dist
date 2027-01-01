@@ -1,22 +1,22 @@
 {
-  "version": 38,
+  "version": 39,
   "enc": "aes-gcm",
-  "iv": "FVDN0f5L7vEe4ZK+",
+  "iv": "4k1NUSNO6quOw5Sx",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc8",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc9",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc10"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc8",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc9",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc10"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v38.enc1",
-  "sha256": "ec988a55efbfb8034c56f57ea2418c7b5cda951e26baf4d501a3155fac2d4624",
-  "notes": "V38：王群特效包六套透明PNG图集(攻杀十字/刺杀锥形/野蛮冲撞/半月/烈火/普攻刀光,镜像同步命中帧,地面羽化)+UI素材包暗红鎏金九宫格(按钮面板公告结算PK匹配商店价格酒馆骰子轮设置开关滑杆拾取五色光柱)",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v39.enc1",
+  "sha256": "b357fb12e828d1b002653ac225d26d395a05dd332c74150aab315a9fd22aac42",
+  "notes": "V39：纯文字界面全图标化(拾取品质横幅/PK匹配对决框装备属性芯片/公告toast图标/结算奖励/铁匠铺商店页签筛选/HUD资源/道具小圈真实图标/战斗金属横幅)+宝箱图标与铁匠铺人物图修复",
   "sig_alg": "ES256",
-  "sig": "MEYCIQDknuMbRpFW4LrV4o3Kg9znoWkH/VtmBkEVz19l5owH7gIhAKiIPtZhJKKvcKylHOcxMW3WqHl29QcLGOT0vMvKb1jl"
+  "sig": "MEUCIAlCknilLUfUnpXGYc8sEA5thg02s7nWj3/lTZiW/xdMAiEA85bJnc7z6M56EoTGDZSJUiB29/Ia6+P5o1AB5bozugI="
 }
