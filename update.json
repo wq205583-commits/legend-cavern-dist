@@ -1,20 +1,20 @@
 {
-  "version": 35,
+  "version": 36,
   "enc": "aes-gcm",
-  "iv": "Mw34BY6kjf3IEsZJ",
+  "iv": "GJPr88XkJW8vWZ6l",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc8"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc8"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v35.enc1",
-  "sha256": "7ebdf7e1627dba7e0e442e1b2f5d6f9c0c2e7c4792993b43aa109155b64baafd",
-  "notes": "V35：视频特效可见度修复+Grok打击感参数（投射物走帧表/图集alpha增亮/trauma屏震/顿帧分级）",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v36.enc1",
+  "sha256": "1724fcc1471b9c94f10196a848cb857d2d7db5bb2ac5762eb9f0c3125b5cddb0",
+  "notes": "V36：特效帧表改1024 JPG黑底兼容安卓WebView，预解码抠黑双层加色，旧特效移除，流畅档不禁用",
   "sig_alg": "ES256",
-  "sig": "MEUCIQDfluaPM+5pQGiGkKj6Q2nedP5PKUxOrtwgBkGhUZxLfgIgYPFKmGNqJ4p0IQ+w6TC4FVLyNBTFFlQ4gY+DO9t0VeE="
+  "sig": "MEQCIDhzjupB/X1+BfOradIOjC75coEri4ocHPZi7Ig/A0lrAiAl3/H3D4zec8joYPN+ndDhYiQJv4g0aRQQVeHKNtEkBA=="
 }
