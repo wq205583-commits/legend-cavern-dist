@@ -1,22 +1,27 @@
 {
-  "version": 75,
+  "version": 83,
   "enc": "aes-gcm",
-  "iv": "CxtzzlTevg9wNRkl",
+  "iv": "s+V3+FtsyH9/ShG9",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc8",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc9",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc10"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc8",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc9",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc10",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc11",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc12",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc13",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc14",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc15"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc1",
-  "sha256": "c56e32edc06edd4d94f3ec5bb91a55a0298ccd877b0244ed0f50fed065d42bd1",
-  "notes": "擂台匹配一屏对阵、装备对比、道具握持与击中反馈",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v83.enc1",
+  "sha256": "badb33c1937434b68dbbf0af420c8b9503597215c7adf2d0f3dc9cf1266b3532",
+  "notes": "城镇左闯关右PK，神兵阁、决斗优化和祖玛赤月牛魔怪物更新",
   "sig_alg": "ES256",
-  "sig": "MEUCIAXLMr/guuMHpEegIXGhqDCMI0DQO0mBiB4dv9QjBztOAiEAuQJFa04VWP0FTt+ojG6iWAEcubODe6+m+U9B0+vn1I0="
+  "sig": "MEUCIQCTrgnG0ZUmZopZubUWJxvXNvPwDge+KdpfIO3Is3EsRQIgXxBONzeb95awa72KtIuDViyGzX55L08AQJtOehPn/qs="
 }
