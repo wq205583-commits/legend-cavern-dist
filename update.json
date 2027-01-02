@@ -1,22 +1,22 @@
 {
-  "version": 73,
+  "version": 75,
   "enc": "aes-gcm",
-  "iv": "Q09RZZxKT/d1RKzb",
+  "iv": "CxtzzlTevg9wNRkl",
   "parts": [
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc1",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc2",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc3",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc4",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc5",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc6",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc7",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc8",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc9",
-    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc10"
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc1",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc2",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc3",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc4",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc5",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc6",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc7",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc8",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc9",
+    "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc10"
   ],
-  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v73.enc1",
-  "sha256": "af07b10f33be4f71db880dc0abd63de59abd83e6d56b1c6139ff5d8ac3d0d9c5",
-  "notes": "决斗场连段保护、对手朝向、道具追击与共用冷却",
+  "html_url": "https://raw.githubusercontent.com/wq205583-commits/legend-cavern-dist/main/index-v75.enc1",
+  "sha256": "c56e32edc06edd4d94f3ec5bb91a55a0298ccd877b0244ed0f50fed065d42bd1",
+  "notes": "擂台匹配一屏对阵、装备对比、道具握持与击中反馈",
   "sig_alg": "ES256",
-  "sig": "MEYCIQDa0mY2mr5gAIFhKmfvSmiR6D7EfIAzkvQidSkQpYT9bwIhAIayKwAonzjBqN9RDTBKGXh9WEjrepgroVuPTSremiH+"
+  "sig": "MEUCIAXLMr/guuMHpEegIXGhqDCMI0DQO0mBiB4dv9QjBztOAiEAuQJFa04VWP0FTt+ojG6iWAEcubODe6+m+U9B0+vn1I0="
 }
